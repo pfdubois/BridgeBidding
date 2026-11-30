@@ -168,13 +168,12 @@ What New Bids Mean
 Western Cue
 ~~~~~~~~~~~
 
-When our side has found a fit, usually in a minor, and we have enough for game, a cue
+When we have enough for game, a three-level cue
 bid of the opponents' suit asks partner to bid 3N with a stopper in that suit.
 For example:
 
    | 1♦ (1♥) 2♣ (P)
    | 3♣ (P) 3♥! (asking for a heart stopper)
 
-Opener bids 3N with a heart stopper. Without one, he bids something else, often
-returning to clubs. The cue bidder may hold a partial stopper such as Qx or Jxx,
-which would be enough if partner has Jx or Qx.
+Opener bids 3N with a heart stopper. Without one, he bids something else, in this case
+likely returning to clubs. 

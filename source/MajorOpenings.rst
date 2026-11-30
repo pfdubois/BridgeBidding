@@ -171,8 +171,9 @@ See also :ref:`Bergen Raises <bergen_raises>`, an advanced way to show four-card
 Game-Forcing Raises
 ~~~~~~~~~~~~~~~~~~~
 
-With a game-going hand and three trump, we basically make a :ref:`2/1 bid <twooverone>` if we can.
-The rules are (besides the length and strength requirements):
+With a game-going hand and three trump, we basically make a :ref:`2/1
+bid <twooverone>` if we can. The rules are (besides the length and
+strength requirements):
 
 * Bid 1♠ with |5ormore|, or 
 * With four spades, prefer 1♠ to bidding 2m unless your minor is longer than your spades.
@@ -215,8 +216,8 @@ Opener responds to J2NT by revaluing his hand in light of the
 fit. We call this new value "declarer points".  Now:
 
 * With a balanced or semi-balanced hand and no shortness, there are three bids
-  available: 3M, 3N, or 4M. The 3N bid can be given a meaning since you've found a
-  major fit.
+  available: 3M, 3N, or 4M. The 3N bid can be given an artificial meaning since you've 
+  found a major fit.
 
   *  1M – 2N! – 3M |16ormore| declarer points, no shortness, slam interest.
   *  1M – 2N! – 3N 14-15 declarer points, no shortness.
@@ -231,15 +232,38 @@ fit. We call this new value "declarer points".  Now:
   You have a choice in the latter case since obviously you have a shortness. Choose the
   suit bid only with a :term:`good suit`. However, if you have a void, show the void. 
 
-After the opener replies to J2N, a non-jump bid in a side suit is a control bid, 
-which are discussed in more detail in the chapter on 
-:ref:`slam bidding <control_bidding>`.
+.. rubric:: Responder's Second Bid 
 
-When opener shows shortness, responder must examine his holding in that suit. A
+If the opener showed shortness, responder must examine his holding in that suit. A
 good holding is paradoxically bad, because those values will likely be wasted
 in the play. However, no wasted values is the legendary "30-point deck"
 situation -- all your values are working and you have nearly all the honors in
 the other three suits. Explore for slam.
+
+After the opener replies to J2N, a non-jump bid in a side suit starts control bids, 
+which are discussed in more detail in the chapter on 
+:ref:`slam bidding <control_bidding>`. With no interest in slam, responder should 
+signoff with 4M as the final contract.
+
+
+.. index:: 
+   !single:The Church of We Agreed
+
+.. rubric:: The Church of We Agreed 
+
+You can avoid a lot of mistakes if you join the Church of We Agreed. The
+doctrine of this faith is that once we have agreed on a major suit, that
+suit is going to be trump. We don't play any matchpoint games about
+bidding notrump, and we don't go looking for another, better suit. For
+example, after 1♠︎ – 2♠︎, 3♥︎ is not an attempt to see if we also have a
+heart fit. It is a help-suit game try. And after 1♦︎ – 1♥︎ – 2♥︎, 4♦︎ is
+not an attempt to go back to diamonds; maybe you don't know what it is,
+but since We Agreed, it isn't a diamond suit. And 3♦︎ might be showing a
+double fit, looking for slam, but it isn't giving you a choice between
+the two suits — because already, We Agreed.
+
+The situation is different after a minor agreement, since we might want to play in 
+notrump, and the bids of new suits tend to be showing or asking for stoppers.
 
 .. rubric::
    The Hand And Jacoby 2NT
