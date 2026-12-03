@@ -150,20 +150,33 @@ If opener doesn't show a fit then bid NT at an appropriate level as in the no-ma
 Both Majors (4-4, 5-4)
 ^^^^^^^^^^^^^^^^^^^^^^
 
-If weak (0-7 HCP), transfer to a five-card major and pass, 
-unless :ref:`Garbage Stayman <GarbageStayman>` applies (4=4=4=1 or 4=4=5=0).
+If weak (0-7 HCP), transfer to a five-card major and pass.
+With 4-4 in the majors and a club shortage (4=4=4=1 or 4=4=5=0), bid
+Stayman and pass any reply. If playing :ref:`Garbage Stayman <GarbageStayman>`,
+with a weak hand that is 4-4 or better in the majors, bid Stayman, then 2♥
+over 2♦; opener passes or corrects to 2♠.
 
-Otherwise start with Stayman 2♣ (artificial, asks for a 4-card major).
+With invitational or better values:
+
+* 4-4 in the majors, or five spades and four hearts: start with Stayman 2♣.
+* Four spades and five hearts, invitational: transfer to hearts, then bid 2♠.
+  Invitational 5-5 uses the same auction.
+* Four spades and five hearts, game-forcing: start with Stayman.
+
 Opener replies:
 
 * 2♦ = no 4-card major 
 * 2♥ = |4ormore| hearts (may have spades) 
 * 2♠ = |4ormore| spades (denies 4 hearts)
 
-Then invite or raise to game in a discovered fit, or bid
-2NT/3NT if no fit. 
+If opener shows a major, invite or raise to game. If opener bids 2♦:
 
-Optional: With a game-forcing hand, after a 2♦ denial, use :ref:`Smolen <Smolen>`.
+* With 4-4, bid 2NT or 3NT.
+* With five spades, bid 2♠ to invite or 3♠ to force.
+* With five hearts and a game-forcing hand, bid 3♥.
+
+Optional: with a game-forcing hand after a 2♦ denial, use :ref:`Smolen <Smolen>`
+and bid the four-card major at the three-level instead.
 
 5-5 Majors 
 ^^^^^^^^^^
@@ -175,9 +188,11 @@ default:
 * Invitational: Transfer to hearts then bid 2♠.
 * Game forcing: Transfer to spades then bid 3♥︎.
 
-Quiz: How do we know the responder is 5-5 in the majors in these cases? 
-
-Answer: he did not bid Stayman.
+Only the game-forcing sequence shows 5-5. Responder transferred to spades
+and then bid 3♥; a game-forcing 5-4 hand starts with Stayman. Transfer to
+hearts, then 2♠, is also the invitational bid with four spades and five hearts.
+A weak transfer, then pass, is also how a weak 5-4 or a weak one-suited major
+is bid.
 
 Long Minor (no 4-card major)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
