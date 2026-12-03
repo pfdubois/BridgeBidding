@@ -112,6 +112,9 @@ Online
 #. Bridge Winners (https://bridgewinners.com) is the premier bridge news and 
    discussion site.
    
+#. Bridge Classroom (https://bridge-classroom.com) by Rick Wilson has many tools for 
+   practicing and in particular practicing conventions by generating appropriate deals.
+   
 #. The American Contract Bridge League (https://acbl.org) has a monthly bridge magazine
    that is worth the membership fee by itself. They can help you find a club or 
    tournament, learn how to fill out your convention card, and explain the bridge 

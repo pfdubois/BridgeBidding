@@ -49,6 +49,19 @@ has to have done the same.
 .. note::
    
    Better work on your defense first! You're on defense half the time!
+   
+.. index::
+   single:convention; practicing online
+   
+.. _practicing:
+   
+How Can We Practice?
+--------------------
+
+See Rick Wilson's "Bridge Classroom" site at bridge-classroom.com has
+lots of great tools.  The BBO Bidding Scenarios tab has browser plugins
+that generate suitable hands. (Caution, the BBO robots play
+some conventions differently than in this book.)
 
 The Core Conventions
 --------------------

@@ -171,8 +171,8 @@ know. Lately I have greatly profited by taking lessons from Marc Smith. I have
 also learned from expert players including Marty Bergen, Rob Barrington, Gavin
 Wolpert, Howard Schutzman, Oliver Clarke, Alex Martelli, and Jim and Pat Leary;
 and received encouragement from my fellow learners and partners, especially
-Douglas Schmickrath, David Silberman, Julia Beatty, Ally Whiteneck, and John
-Engstrom.
+Douglas Schmickrath, David Silberman, Julia Beatty, Ally Whiteneck, John Engstrom, and
+Rick Wilson.
 
 I am definitely a #Gavinista. Gavin's set of video lessons at wolpertbridge.com covers 
 everything; if you learn better from people than from books, this might be the best 
