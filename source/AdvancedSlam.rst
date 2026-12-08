@@ -96,6 +96,26 @@ The point of Last Train is to allow classifying your hand as having slam interes
 possible slam interest, or no slam interest by continuing past game, bidding Last Train,
 or just bidding game. 
 
+Serious 3NT
+-----------
+
+.. _serious_3nt:
+
+.. index::
+   pair: convention; Serious 3NT
+
+If we have agreement on a 8-card or better major fit at the three level, 
+there are three bids available to continue to game: bid game, bid 3N as an artificial
+bid, or make a control-showing bid. 
+
+With the Serious 3NT convention, 3NT is a serious slam try, while the control-showing 
+bid is mild interest in slam, and just bidding game shows no slam interest. 
+But it isn't a simple agreement, because when is 3N just to play?
+
+See Larry Cohen's discussion at www.larryco.com for his thoughts on this
+expert-level convention. Of course, bridge players being bridge players, there
+is also Non-Serious 3N.
+
 Five Notrump Pick-A-Slam
 ------------------------
 

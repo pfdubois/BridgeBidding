@@ -253,7 +253,7 @@ Each table has the same rows in the same order, so you can compare the situation
    * - Simple raise
      - 2M: |3ormore| trump, 6-|bad10|.
    * - Limit raise, 3-card
-     - 1N (forcing), then 3M: three trump, 10-11.
+     - 1N (forcing), then 3M: three trump, 10-11. If opener rebids 2M, jump to 4M.
    * - Limit raise, 4-card
      - 3M: |4ormore| trump, 10-11.
    * - Game-forcing raise

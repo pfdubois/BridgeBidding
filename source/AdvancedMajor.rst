@@ -247,25 +247,6 @@ the two minors to the other major.
 Note: Since a 5332 with 15-17 HCP would be opened 1N, the 3♦! reply to 2N! is usually 
 5422, or it is |18ormore| HCP. 
 
-
-Serious 3NT
------------
-
-.. index::
-   pair: convention; Serious 3NT
-
-If we have agreement on a 8-card or better major fit at the three level, 
-there are three bids available to continue to game: bid game, bid 3N as an artificial
-bid, or make a control-showing bid. 
-
-With the Serious 3NT convention, 3NT is a serious slam try, while the control-showing 
-bid is mild interest in slam, and just bidding game shows no slam interest. 
-But it isn't a simple agreement, because when is 3N just to play?
-
-See Larry Cohen's discussion at www.larryco.com for his thoughts on this
-expert-level convention. Of course, bridge players being bridge players, there
-is also Non-Serious 3N.
-
 Jordan All The Time
 -------------------
 

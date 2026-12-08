@@ -156,7 +156,8 @@ With an invitational hand (10-11 points) and support, you make a :term:`limit ra
 so called because the bid limits your strength to a narrow range. 
 
 With an invitational hand and three trump, we bid 1N(forcing) and then bid 3M on our next 
-turn. (As a passed hand, you would use :ref:`Reverse Drury <Reverse_Drury>` instead.)
+turn, unless opener has rebid 2M. Then jump to 4M. (As a passed hand, you would use
+:ref:`Reverse Drury <Reverse_Drury>` instead.)
 
 With an invitational hand and |4ormore| trump, we bid 3M immediately.
 
@@ -189,7 +190,8 @@ discussed below. If the hand is strong enough to have definite slam interest we 
 make a 2/1 bid or use Jacoby 2NT (such as with a 1=4=4=4 hand). 
 
 See also :ref:`Advanced Major Auctions <improved_major>` for another system of replies
-to Jacoby 2NT and for Serious 3NT, and :ref:`Italian Control Bidding <Italian>`.
+to Jacoby 2NT, :ref:`Serious 3NT <serious_3nt>` in
+:ref:`Advanced Slam Bidding <advanced_slam_bidding>`, and :ref:`Italian Control Bidding <Italian>`.
 
 Jacoby 2NT
 ^^^^^^^^^^
@@ -546,7 +548,7 @@ Our hand is not balanced, so if 1N had to be balanced, we would have no bid.
    a balanced hand. 
 
 Over 1♥, 1N denies four spades. With an invitational hand and three trump, you bid
-1N and then 3M; see :ref:`The Limit Raise <limit_raise_major>`.
+1N and then 3M, or 4M if opener has rebid 2M; see :ref:`The Limit Raise <limit_raise_major>`.
 
 After 1N Forcing
 ~~~~~~~~~~~~~~~~
@@ -624,8 +626,11 @@ If opener has rebid his major, e.g. 1♠ – 1N(forcing) – 2♠, then
 responder's bids are:
 
 *  pass with 6-9 HCP
-*  raise with 10-11 support points, and 2 or 3 trumps; this is not
+*  raise to 3M with 10-11 support points and exactly two trumps; this is not
    forcing
+*  jump to 4M with 10-11 support points and three trumps. If responder bids
+   only 3M, an opener with a weak six-card suit might pass. With a 6-3 fit
+   it is better to bid the game and hope it makes than to miss it.
 *  2N is 10-11 HCP, fewer than two trump, not forcing. This bid does not
    promise stops or a NT shape.
 *  3 of a new suit, 10-11, very good |6ormore| card suit, invitational.
