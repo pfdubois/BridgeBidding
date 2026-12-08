@@ -114,18 +114,24 @@ structure for the remaining bids at the three-level. These are all game forcing.
 After 1N, with a game forcing hand, 
 
 * 3♣ is Five-Card Stayman;
-* 3♦ is a five-five or better hand in the minors;
+* 3♦ is a five-five or better hand in the minors. Opener with a five-card
+  major may bid it, to find a 5-3 fit if responder is 3-0-5-5 or 0-3-5-5.
+  To bid 3N, opener needs both majors well stopped.
 * 3♥ is a "splinter" showing exactly 3 spades and 1 heart, with (54) in the minors.
   Alert this as "3=1=(54)".
 * 3♠ is a "splinter" showing exactly 1 spade and 3 hearts.
   Alert this as "1=3=(54)".
 
-The notation (54) means 4=5 or 5=4. 
- 
+The notation (54) means 4=5 or 5=4.
+
+Reversing the two splinters is optional: 3♥ would show 1=3=(54) and 3♠
+would show 3=1=(54). Opponents are then less likely to double the bid to
+show that suit (:term:`lead-directing`). The cost is more to remember.
+
 The three minor suit bids alert opener to the dangers of playing 3N without stoppers in the 
 major suits. The splinter bids also show us any 5-3 major fit that is available.
-Opener can bid 3N if possible or bid his best minor. The question of whether or not to
-go to 5m is up to the responder since opener's range is defined. Just avoiding a 3N that
+After a splinter, opener chooses between 3N and five of his best minor: he
+can see whether the short major is stopped. Just avoiding a 3N that
 others will be going down in may be a good result.
  
 Four-Way Transfers
